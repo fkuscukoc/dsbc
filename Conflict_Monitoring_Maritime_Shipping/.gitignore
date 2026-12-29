@@ -1,0 +1,5 @@
+.ipynb_checkpoints/
+__pycache__/
+.env
+*.dump
+bbc_full_2024.csv
